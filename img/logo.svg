@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="100">
+  <text x="50%" y="55%" font-family="Poppins, Arial, sans-serif" font-size="46" text-anchor="middle" fill="black" font-weight="700">
+    Digital<tspan font-weight="900">HUB</tspan>
+  </text>
+  <rect x="245" y="65" width="90" height="3" fill="black" rx="1.5"/>
+</svg>
